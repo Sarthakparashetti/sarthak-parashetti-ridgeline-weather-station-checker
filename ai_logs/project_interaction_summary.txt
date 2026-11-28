@@ -1,0 +1,106 @@
+# AI Interaction Log – Ridgeline Weather Station Data Quality Project
+
+## 1. Purpose
+
+I used ChatGPT as an AI assistant while developing and reviewing my Ridgeline weather-station data quality checker. The assistance focused on understanding the dataset, developing and debugging Python scripts, reviewing the generated results, and preparing the project documentation.
+
+The final technical decisions and submission materials were reviewed by me.
+
+## 2. Dataset and Initial Analysis
+
+I worked with the provided Ridgeline dataset containing weather-station information and sensor readings.
+
+The analysis involved identifying potential data-quality issues, including:
+
+- Missing or incomplete observations.
+- Sensor readings outside expected ranges.
+- Unusual temperature and pressure patterns.
+- Sensor values that remained unchanged for extended periods.
+- Incorrect timestamps and clock offsets.
+- Duplicate records.
+- Possible sensor calibration and measurement-unit problems.
+
+The findings were used to generate station-level quality flags and recommendations.
+
+## 3. Python Checker Development
+
+ChatGPT assisted with developing and debugging the reusable Python checker.
+
+The project uses:
+- Python
+- Pandas
+- NumPy
+
+The checker was executed using the following command:
+
+`py ridgeline_check.py "C:\Users\Admin\Documents\College\IP\ridgeline_data_pack"`
+
+The script successfully generated `flags.csv` containing 18 rows.
+
+The latest action counts were:
+
+| Action | Count |
+|---|---:|
+| Keep | 3 |
+| Correct | 6 |
+| Exclude | 9 |
+| **Total** | **18** |
+
+These counts represent the latest execution results.
+
+## 4. Report Generation and Debugging
+
+The report-generation script initially encountered a Windows encoding error because the default Windows character encoding could not write a checkmark character.
+
+With AI assistance, I identified the issue and changed the HTML file-writing operation to use UTF-8 encoding:
+
+`open("report.html", "w", encoding="utf-8").write(html)`
+
+After this correction, the report-generation script executed successfully and produced `report.html`.
+
+I then opened the HTML report in a browser and saved it as `report.pdf` using the browser's print function.
+
+## 5. Documentation Review
+
+ChatGPT helped review and improve the following documentation:
+
+- `README.md` – project description, dependencies and execution instructions.
+- `DECISIONS.md` – reasoning behind station inspection priorities, uncertain corrections, AI mistakes, future improvements and the solar-noon calculation.
+
+The review focused on explaining the reasoning behind the decisions and identifying inconsistencies in timestamps and correction intervals.
+
+I also reviewed the recommendations and retained responsibility for the final technical decisions.
+
+## 6. Troubleshooting
+
+One issue occurred because the dataset was not located in the project directory originally used in the commands.
+
+I searched the Documents folder and located the actual dataset at:
+
+`C:\Users\Admin\Documents\College\IP\ridgeline_data_pack`
+
+Using this corrected path allowed the checker and report generator to execute successfully.
+
+Another issue involved the Python environment. I used the `py` launcher consistently to run the scripts with the interpreter where the required dependencies were installed.
+
+## 7. Current Project Files
+
+The project directory contains:
+
+- `ridgeline_check.py`
+- `make_report.py`
+- `flags.csv`
+- `report.html`
+- `report.pdf`
+- `DECISIONS.md`
+- `README.md`
+- `requirements.txt`
+- `ai_logs/`
+
+## 8. AI Assistance and My Responsibility
+
+ChatGPT was used as a support tool for code development, debugging, understanding data-quality findings, reviewing documentation and organizing the submission process.
+
+I reviewed the generated outputs and used the dataset and program results to make the final decisions. AI-generated suggestions were not treated as automatically correct, particularly when dealing with sensor corrections, timestamp interpretation and recommendations for physical inspection.
+
+The purpose of maintaining this log is to document how AI assistance was used during the project.

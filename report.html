@@ -1,0 +1,65 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Ridgeline network health – week before the spring summary</title>
+<style>
+@page { size: A4; margin: 14mm 15mm; }
+body { font: 10.2pt/1.42 Georgia, "Times New Roman", serif; color:#1c1c1c; margin:0; }
+h1 { font: 700 17pt/1.15 Georgia, serif; margin:0 0 3px; }
+h2 { font: 700 10pt Helvetica, Arial, sans-serif; letter-spacing:.06em; text-transform:uppercase; color:#8a3b12; margin:14px 0 4px; }
+.sub { color:#555; font:9pt Helvetica,Arial,sans-serif; margin-bottom:8px; }
+.ans { border-left:4px solid #8a3b12; padding:2px 0 2px 10px; margin:8px 0 6px; }
+.ans p { margin:2px 0; }
+table { border-collapse:collapse; width:100%; font:8.6pt Helvetica,Arial,sans-serif; }
+th { font-weight:600; color:#555; text-align:center; padding:2px 3px; border-bottom:1px solid #999; }
+td { padding:3px 4px; border-bottom:1px solid #e4e0d8; }
+td.c { text-align:center; width:34px; font-weight:700; }
+td.st { white-space:nowrap; } td.tl { color:#444; }
+.ok { color:#2f6b3a; } .fix { background:#f3e6b8; color:#5a4500; font-weight:600; }
+.dbt { background:#f0c9a8; color:#6b2a00; } .out { background:#d9d4cc; color:#333; }
+.key { font:8.3pt Helvetica,Arial,sans-serif; color:#444; margin:5px 0 0; }
+.key b { padding:0 5px; }
+.chart text { font:7.5pt Helvetica,Arial,sans-serif; fill:#555; }
+.chart .g { stroke:#ddd; stroke-width:.6; } .band { fill:#d6d3cc; }
+.chart .s4 { fill:none; stroke:#8a3b12; stroke-width:1.8; } .chart .s4t { fill:#8a3b12; font-weight:700; }
+.chart .mk { stroke:#333; stroke-dasharray:3 2; stroke-width:.8; } .chart .mkt { fill:#333; }
+.pg { page-break-after:always; }
+ul { margin:3px 0 3px 16px; padding:0; } li { margin:2px 0; }
+.small { font:8.3pt Helvetica,Arial,sans-serif; color:#555; }
+.two td { border:0; vertical-align:top; font:10pt/1.4 Georgia,serif; padding:0 8px 0 0; }
+</style></head><body>
+<div class="pg">
+<h1>Ridgeline network: what to trust, where to go</h1>
+<div class="sub">Six weeks of data, 1 March – 11 April 2025, 8 stations. For Monday’s decisions by the network coordinator.</div>
+<div class="ans"><p><b>For the spring summary:</b> use S01 in full. Use S02, S06 and S07 after the simple fixes listed below. Leave out the marked gaps at S03, S04, S05 and S08, and do not quote S04 daytime temperatures until its sensor is checked.</p>
+<p><b>For the technician:</b> send them to <b>S04, Foothills Community Garden</b>, to check the temperature shield.</p></div>
+<h2>1 · Which data is good enough</h2>
+<table><tr><th style="text-align:left">Station</th><th>Temp</th><th>Humid.</th><th>Press.</th><th>Wind</th><th>Rain</th><th>Sun</th><th style="text-align:left">What happened</th></tr><tr><td class="st"><b>S01</b> Saddle Ridge Hut</td><td class="c ok">✓</td><td class="c ok">✓</td><td class="c ok">✓</td><td class="c ok">✓</td><td class="c ok">✓</td><td class="c ok">✓</td><td class="tl">Clean. Cold and windy because it is the highest site.</td></tr><tr><td class="st"><b>S02</b> North Mesa School</td><td class="c ok">✓</td><td class="c ok">✓</td><td class="c fix">fix</td><td class="c ok">✓</td><td class="c ok">✓</td><td class="c ok">✓</td><td class="tl">Pressure board swap left a 6.5 hPa jump; subtract it.</td></tr><tr><td class="st"><b>S03</b> Valley Library</td><td class="c out">✗</td><td class="c ok">✓</td><td class="c ok">✓</td><td class="c ok">✓</td><td class="c ok">✓</td><td class="c ok">✓</td><td class="tl">Temperature sensor failing: lost 80 h, four error readings.</td></tr><tr><td class="st"><b>S04</b> Foothills Community Garden</td><td class="c dbt">?</td><td class="c ok">✓</td><td class="c ok">✓</td><td class="c ok">✓</td><td class="c out">✗</td><td class="c ok">✓</td><td class="tl">Rain gauge was blocked; temperature runs warm in sun.</td></tr><tr><td class="st"><b>S05</b> Eastside Rec Centre</td><td class="c ok">✓</td><td class="c out">✗</td><td class="c ok">✓</td><td class="c ok">✓</td><td class="c ok">✓</td><td class="c ok">✓</td><td class="tl">Humidity sensor stuck for 3½ days. Install sheet latitude is wrong.</td></tr><tr><td class="st"><b>S06</b> South Hills Fire Station</td><td class="c fix">fix</td><td class="c fix">fix</td><td class="c fix">fix</td><td class="c fix">fix</td><td class="c fix">fix</td><td class="c fix">fix</td><td class="tl">Clock reset to local time (6 h slow) after battery swap; fixable.</td></tr><tr><td class="st"><b>S07</b> Riverbend Farm</td><td class="c ok">✓</td><td class="c ok">✓</td><td class="c ok">✓</td><td class="c fix">fix</td><td class="c ok">✓</td><td class="c ok">✓</td><td class="tl">New anemometer reads in m/s; multiply by 3.6.</td></tr><tr><td class="st"><b>S08</b> Plains Grange Hall</td><td class="c fix">fix</td><td class="c fix">fix</td><td class="c fix">fix</td><td class="c fix">fix</td><td class="c fix">fix</td><td class="c fix">fix</td><td class="tl">35 h outage (16–18 Mar) to leave out; last day of the file is a repeat to delete.</td></tr></table>
+<div class="key"><b class="ok">✓</b> use as is &nbsp;<b class="fix">fix</b> use after the stated correction &nbsp;<b class="dbt">?</b> correction uncertain, do not quote &nbsp;<b class="out">✗</b> leave out (the checker lists exact times in flags.csv)</div>
+<h2>What to do with the fixes</h2>
+<ul>
+<li><b>S06:</b> every reading after 24 March 16:00 UTC is stamped 6 hours early (the logger restarted on local time). Add 6 hours; nothing else is wrong. The GPS receiver and the daily sunshine curve both show the same 6 hours.</li>
+<li><b>S02:</b> subtract 6.5 hPa from pressure after 21 March 17:20 UTC (the swapped board reads high).</li>
+<li><b>S07:</b> multiply wind speed by 3.6 after 26 March 15:40 UTC; the new anemometer reports metres per second. This is the best-fitting explanation, not a proven one.</li>
+<li><b>S04 rain:</b> the gauge was blocked from 29 March until it was cleared on 2 April. The 33 mm that appears in 20 minutes on 2 April is the stored water; it is a fair total for the whole blocked spell (neighbours caught about 31 mm) but says nothing about when it fell.</li>
+<li><b>S05:</b> the install sheet says latitude 39.57; its GPS says 39.754. Correct the sheet.</li>
+</ul>
+<div class="small">Day-to-day rain at the other stations, all sunshine readings and all pressure and wind direction readings not mentioned above passed every check.</div>
+</div>
+<div>
+<h1>The visit: S04, Foothills Community Garden</h1>
+<div class="sub">One hour, one station, next week.</div>
+<h2>Why S04</h2>
+<p>Until 14 March S04 sat about 1 °C above its neighbours whatever the sunshine. After the fence and the shield’s post were repainted on 15 March it began reading warmer, and only when the sun is out: about 2–3 °C warm in full sun in late March, nearer 5 °C in April. At night it still agrees. Each line below is one period; the more sun, the bigger the gap.</p>
+<svg viewBox="0 0 560 190" width="100%" class="chart"><line x1="40" x2="490" y1="142.0" y2="142.0" class="g"/><text x="35" y="145.0" text-anchor="end">+0</text><line x1="40" x2="490" y1="98.0" y2="98.0" class="g"/><text x="35" y="101.0" text-anchor="end">+2</text><line x1="40" x2="490" y1="54.0" y2="54.0" class="g"/><text x="35" y="57.0" text-anchor="end">+4</text><line x1="40" x2="490" y1="10.0" y2="10.0" class="g"/><text x="35" y="13.0" text-anchor="end">+6</text><polyline points="40.0,124.2 87.4,120.7 182.1,121.8 276.8,127.2 371.6,126.2 466.3,108.8" fill="none" stroke="#777" stroke-width="2"/><text x="472.3" y="111.8" style="fill:#777;font-weight:700">1–14 Mar</text><polyline points="40.0,116.0 87.4,116.4 182.1,106.9 276.8,102.1 371.6,91.9 466.3,83.8" fill="none" stroke="#c4783f" stroke-width="2"/><text x="472.3" y="86.8" style="fill:#c4783f;font-weight:700">15 Mar–4 Apr</text><polyline points="40.0,136.8 87.4,119.2 182.1,95.4 276.8,65.6 371.6,46.1 466.3,24.4" fill="none" stroke="#8a3b12" stroke-width="2"/><text x="472.3" y="27.4" style="fill:#8a3b12;font-weight:700">5–11 Apr</text><text x="40" y="176" text-anchor="middle">0</text><text x="135" y="176" text-anchor="middle">200</text><text x="229" y="176" text-anchor="middle">400</text><text x="324" y="176" text-anchor="middle">600</text><text x="419" y="176" text-anchor="middle">800</text>
+<text x="265" y="192" text-anchor="middle">sunshine at the station, W/m²</text></svg>
+<div class="small">S04 temperature minus the median of the other stations (allowing for height), °C, averaged by sunshine level.</div>
+<table class="two" style="margin-top:8px"><tr><td style="width:50%">
+<h2>What to do on site</h2>
+<ul><li><b>First (5 min):</b> look at the shield: is the fresh paint glossy and bright? Is it casting or reflecting sunlight onto the sensor? Are the louvres clogged or the shield tilted?</li>
+<li>Hold a second thermometer, shaded, next to the sensor around midday and compare the two readings.</li>
+<li>If the sensor reads high: move the shield off the repainted post (or matt-paint it) and re-check after 20 minutes.</li>
+<li>Photograph the mount; note the time and both readings.</li></ul></td>
+<td><h2>Why not S03 (second best)</h2>
+<p>S03’s temperature sensor is failing too, but its damage is small and already visible: 3½ days lost and four obvious error codes, which we can simply leave out. S04’s fault is silent: the numbers look plausible, cover half the period, and would pull the spring average up unnoticed. If a second visit is possible, go to S03 and swap the temperature sensor.</p></td></tr></table>
+<h2>What we are least sure of</h2>
+<p>The S04 warm bias is measured against neighbours at different heights, so its size (±1 °C) is an estimate. The shield is the likeliest cause, not a proven one. The reference thermometer reading on site settles it.</p>
+<div class="small" style="margin-top:6px">Method: flags.csv, produced by <i>ridgeline_check.py</i>, lists every problem with exact times and evidence. The volunteers’ notebook was read afterwards for context only.</div>
+</div></body></html>
