@@ -1,6 +1,7 @@
 Full name: Sarthak Parashetti  
 Email: sarthak.parashetti@mitwpu.edu.in  
 Video: https://drive.google.com/file/d/1w8C4fs2G4ZroVGNu6BwOwobBBg8hFlDX/view?usp=sharing
+Run: python ridgeline_check.py <path-to-pack-folder>
 
 # Ridgeline Network Checker
 
